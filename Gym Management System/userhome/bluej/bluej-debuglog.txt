@@ -1,0 +1,196 @@
+BlueJ run started: Fri May 16 12:27:22 NPT 2025
+BlueJ version 5.4.1
+Build ID: 76ffe5af
+Java version 21.0.4
+JavaFX version 21.0.3+2
+Virtual machine: OpenJDK 64-Bit Server VM 21.0.4+7-LTS (Eclipse Adoptium)
+Running on: Windows 11 10.0 (amd64)
+Java Home: C:\Users\sinem\Downloads\BlueJ-windows-541\bluej\jdk
+----
+Detected language "english" based on iso639-2 code "eng"
+Opening project: C:\Users\sinem\OneDrive\Desktop\programming final\24046509 Sine Maharjan
+1747377744602: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+java.io.FileNotFoundException while reading import cache: userhome\bluej\import-cache.xml (The system cannot find the file specified)
+====
+
+====
+BlueJ run started: Sun May 25 23:53:05 NPT 2025
+BlueJ version 5.4.1
+Build ID: 76ffe5af
+Java version 21.0.4
+JavaFX version 21.0.3+2
+Virtual machine: OpenJDK 64-Bit Server VM 21.0.4+7-LTS (Eclipse Adoptium)
+Running on: Windows 11 10.0 (amd64)
+Java Home: C:\Users\sinem\Downloads\BlueJ-windows-541\bluej\jdk
+----
+Opening project: C:\Users\sinem\OneDrive\Desktop\prg\programming final\24046509 Sine Maharjan
+1748196487289: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+====
+
+====
+BlueJ run started: Mon May 26 12:39:01 NPT 2025
+BlueJ version 5.4.1
+Build ID: 76ffe5af
+Java version 21.0.4
+JavaFX version 21.0.3+2
+Virtual machine: OpenJDK 64-Bit Server VM 21.0.4+7-LTS (Eclipse Adoptium)
+Running on: Windows 11 10.0 (amd64)
+Java Home: C:\Users\sinem\Downloads\BlueJ-windows-541\bluej\jdk
+----
+Opening project: C:\Users\sinem\OneDrive\Desktop\prg\programming final\24046509 Sine Maharjan
+1748242443140: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+====
+
+====
+BlueJ run started: Tue May 27 08:00:00 NPT 2025
+BlueJ version 5.4.1
+Build ID: 76ffe5af
+Java version 21.0.4
+JavaFX version 21.0.3+2
+Virtual machine: OpenJDK 64-Bit Server VM 21.0.4+7-LTS (Eclipse Adoptium)
+Running on: Windows 11 10.0 (amd64)
+Java Home: C:\Users\sinem\Downloads\BlueJ-windows-541\bluej\jdk
+----
+Opening project: C:\Users\sinem\OneDrive\Desktop\prg\programming final\24046509 Sine Maharjan
+1748312103767: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+====
+
+====
+BlueJ run started: Tue May 27 08:27:08 NPT 2025
+BlueJ version 5.4.1
+Build ID: 76ffe5af
+Java version 21.0.4
+JavaFX version 21.0.3+2
+Virtual machine: OpenJDK 64-Bit Server VM 21.0.4+7-LTS (Eclipse Adoptium)
+Running on: Windows 11 10.0 (amd64)
+Java Home: C:\Users\sinem\Downloads\BlueJ-windows-541\bluej\jdk
+----
+Opening project: C:\Users\sinem\OneDrive\Desktop\prg\programming final\24046509 Sine Maharjan
+1748313729057: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+====
+
+====
+BlueJ run started: Tue May 27 09:05:23 NPT 2025
+BlueJ version 5.4.1
+Build ID: 76ffe5af
+Java version 21.0.4
+JavaFX version 21.0.3+2
+Virtual machine: OpenJDK 64-Bit Server VM 21.0.4+7-LTS (Eclipse Adoptium)
+Running on: Windows 11 10.0 (amd64)
+Java Home: C:\Users\sinem\Downloads\BlueJ-windows-541\bluej\jdk
+----
+Opening project: C:\Users\sinem\OneDrive\Desktop\prg\programming final\24046509 Sine Maharjan
+1748316025504: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+====
+
+====
+BlueJ run started: Tue May 27 09:24:15 NPT 2025
+BlueJ version 5.4.1
+Build ID: 76ffe5af
+Java version 21.0.4
+JavaFX version 21.0.3+2
+Virtual machine: OpenJDK 64-Bit Server VM 21.0.4+7-LTS (Eclipse Adoptium)
+Running on: Windows 11 10.0 (amd64)
+Java Home: C:\Users\sinem\Downloads\BlueJ-windows-541\bluej\jdk
+----
+Opening project: C:\Users\sinem\OneDrive\Desktop\prg\programming final\24046509 Sine Maharjan
+1748317156734: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+java.net.UnknownHostException: No such host is known (blackbox.bluej.org)
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Inet6AddressImpl.java:52)
+	at java.base/java.net.InetAddress$PlatformResolver.lookupByName(InetAddress.java:1211)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(InetAddress.java:1828)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(InetAddress.java:1139)
+	at java.base/java.net.InetAddress.getAllByName0(InetAddress.java:1818)
+	at java.base/java.net.InetAddress.getAllByName(InetAddress.java:1688)
+	at org.apache.http.impl.conn.SystemDefaultDnsResolver.resolve(SystemDefaultDnsResolver.java:45)
+	at org.apache.http.impl.conn.DefaultClientConnectionOperator.resolveHostname(DefaultClientConnectionOperator.java:263)
+	at org.apache.http.impl.conn.DefaultClientConnectionOperator.openConnection(DefaultClientConnectionOperator.java:162)
+	at org.apache.http.impl.conn.ManagedClientConnectionImpl.open(ManagedClientConnectionImpl.java:326)
+	at org.apache.http.impl.client.DefaultRequestDirector.tryConnect(DefaultRequestDirector.java:605)
+	at org.apache.http.impl.client.DefaultRequestDirector.execute(DefaultRequestDirector.java:440)
+	at org.apache.http.impl.client.AbstractHttpClient.doExecute(AbstractHttpClient.java:835)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:83)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:108)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:56)
+	at bluej.collect.DataSubmitter.postData(DataSubmitter.java:177)
+	at bluej.collect.DataSubmitter.processQueue(DataSubmitter.java:133)
+	at bluej.collect.DataSubmitter$1.run(DataSubmitter.java:105)
+====
+
+====
+BlueJ run started: Tue May 27 11:09:13 NPT 2025
+BlueJ version 5.4.1
+Build ID: 76ffe5af
+Java version 21.0.4
+JavaFX version 21.0.3+2
+Virtual machine: OpenJDK 64-Bit Server VM 21.0.4+7-LTS (Eclipse Adoptium)
+Running on: Windows 11 10.0 (amd64)
+Java Home: C:\Users\sinem\Downloads\BlueJ-windows-541\bluej\jdk
+----
+Opening project: C:\Users\sinem\OneDrive\Desktop\prg\programming final\24046509 Sine Maharjan
+1748323456570: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+====
+
+====
+BlueJ run started: Tue May 27 20:24:53 NPT 2025
+BlueJ version 5.4.1
+Build ID: 76ffe5af
+Java version 21.0.4
+JavaFX version 21.0.3+2
+Virtual machine: OpenJDK 64-Bit Server VM 21.0.4+7-LTS (Eclipse Adoptium)
+Running on: Windows 11 10.0 (amd64)
+Java Home: C:\Users\sinem\Downloads\BlueJ-windows-541\bluej\jdk
+----
+Opening project: C:\Users\sinem\OneDrive\Desktop\prg\programming final\24046509 Sine Maharjan
+1748356796946: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+====
+
+====
+BlueJ run started: Tue May 27 20:26:47 NPT 2025
+BlueJ version 5.4.1
+Build ID: 76ffe5af
+Java version 21.0.4
+JavaFX version 21.0.3+2
+Virtual machine: OpenJDK 64-Bit Server VM 21.0.4+7-LTS (Eclipse Adoptium)
+Running on: Windows 11 10.0 (amd64)
+Java Home: C:\Users\sinem\Downloads\BlueJ-windows-541\bluej\jdk
+----
+Opening project: C:\Users\sinem\OneDrive\Desktop\prg\programming final\24046509 Sine Maharjan
+1748356909869: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
+====
+
+====
+BlueJ run started: Thu Nov 27 18:44:11 NPT 2025
+BlueJ version 5.4.1
+Build ID: 76ffe5af
+Java version 21.0.4
+JavaFX version 21.0.3+2
+Virtual machine: OpenJDK 64-Bit Server VM 21.0.4+7-LTS (Eclipse Adoptium)
+Running on: Windows 11 10.0 (amd64)
+Java Home: C:\Users\sinem\Downloads\BlueJ-windows-541\bluej\jdk
+----
+Opening project: C:\Users\sinem\OneDrive\Desktop\islington first year\prg\programming final\24046509 Sine Maharjan
+1764248353630: Listening for JDWP connection on address: javadebug
+Connected to debug VM via dt_shmem transport...
+Communication with debug VM fully established.
